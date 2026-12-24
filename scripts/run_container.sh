@@ -1,3 +1,4 @@
+
 #!/usr/bin/env bash
 set -euo pipefail
 
@@ -109,7 +110,7 @@ fi
 if container_running; then
   echo "==> Контейнер уже запущен, подключаюсь..."
   print_connect_info
-  exec docker exec -it -w "$WORKDIR" "$CONTAINER" bash
+  MSYS_NO_PATHCONV=1 exec docker exec -it -w "$WORKDIR" "$CONTAINER" bash
 fi
 
 if container_exists; then
@@ -139,7 +140,7 @@ if $USE_GPU; then
     $NETWORK_ARGS \
     --gpus all \
     -e NVIDIA_DRIVER_CAPABILITIES=all \
-    -v "$PROJECT_DIR":"$WORKDIR" \
+    -v "$(cygpath -w "$PROJECT_DIR")":"$WORKDIR" \
     "$IMAGE"
 else
   docker run -d \

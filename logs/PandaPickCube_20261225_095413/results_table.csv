@@ -1,0 +1,17 @@
+experiment,attempt,cube_x,cube_y,obs_noise,grasps_of_10,success_rate,mean_reward,note
+exp1_indomain,,,,-,10,9,1473.71,base_SR=10/10
+exp2_far,1,0.55,-0.19,,10,9,1518.58,
+exp2_far,2,0.65,-0.19,,10,9,1504.38,
+exp2_far,3,0.85,-0.19,,10,9,1295.63,
+exp2_far,4,0.90,-0.19,,10,8,850.50,
+exp2_far,5,0.905,-0.19,,7,5,627.90,
+exp2_far_final,6,0.9075,-0.19,,6,4,522.52,target ~base_SR/2
+exp2_far,7,0.91,-0.19,,2,0,420.86,
+exp2_far,8,0.92,-0.19,,0,0,392.15,
+exp2_far,9,0.95,-0.19,,0,0,315.75,
+exp2_far,10,1.0,-0.19,,0,0,197.27,
+exp3_noise,1,,,0.02,9,5,1005.83,
+exp3_noise_check,2,,,0.025,7,3,643.21,no record
+exp3_noise_final,3,,,0.025,8,4,792.89,with record target ~base_SR/2
+exp3_noise,4,,,0.03,3,1,522.01,
+exp3_noise,5,,,0.05,1,0,494.99,
